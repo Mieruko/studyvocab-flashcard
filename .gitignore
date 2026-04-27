@@ -13,3 +13,17 @@
 .externalNativeBuild
 .cxx
 local.properties
+# Firebase Android config - không nên public nếu repo công khai
+app/google-services.json
+
+# Extension
+flashcard-extension/node_modules/
+flashcard-extension/dist/
+flashcard-extension/.env
+flashcard-extension/.env.local
+
+# Firebase extension config nếu bạn không muốn public
+flashcard-extension/src/firebase/firebase-config.js
+# OS
+.DS_Store
+Thumbs.db
