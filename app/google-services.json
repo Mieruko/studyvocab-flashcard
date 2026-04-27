@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "224851399004",
+    "project_id": "flashcard-6cd53",
+    "storage_bucket": "flashcard-6cd53.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:224851399004:android:dad5e1ec35ab5348183199",
+        "android_client_info": {
+          "package_name": "com.buidung.flashcard"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "224851399004-rvhpvn440t4c2bnql95sbnp7g6gpfad6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYRmvNabp3F_KBTZQuQu4svae8da2u8-4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "224851399004-rvhpvn440t4c2bnql95sbnp7g6gpfad6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

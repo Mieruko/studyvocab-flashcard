@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>StudyVocab</title>
+  <link rel="stylesheet" href="/src/popup.css" />
+</head>
+<body>
+  <div class="popup">
+    <header class="header">
+      <div>
+        <h1>StudyVocab</h1>
+        <p>Send words to your Android app</p>
+      </div>
+    </header>
+
+    <section id="authSection" class="card">
+      <h2>Login</h2>
+
+      <label>Email</label>
+      <input id="emailInput" type="email" placeholder="you@example.com" />
+
+      <label>Password</label>
+      <input id="passwordInput" type="password" placeholder="Password" />
+
+      <button id="loginBtn" class="primary-btn">Login</button>
+
+      <p id="authMessage" class="message"></p>
+    </section>
+
+    <section id="mainSection" class="card hidden">
+      <div class="user-row">
+        <div>
+          <p class="small-label">Logged in as</p>
+          <p id="userEmail" class="user-email">-</p>
+        </div>
+        <button id="logoutBtn" class="ghost-btn">Logout</button>
+      </div>
+
+      <label>Selected word</label>
+      <input id="wordInput" type="text" placeholder="Select a word on a webpage" />
+
+      <label>Meaning Vietnamese</label>
+      <textarea id="meaningInput" rows="2" placeholder="Optional. You can edit later in Android app."></textarea>
+
+      <label>Tag</label>
+      <input id="tagInput" type="text" value="extension" />
+
+      <div class="source-box">
+        <p class="small-label">Source</p>
+        <p id="sourceTitle">-</p>
+        <p id="sourceUrl">-</p>
+      </div>
+
+      <button id="addWordBtn" class="primary-btn">Add to StudyVocab</button>
+
+      <p id="mainMessage" class="message"></p>
+    </section>
+  </div>
+
+  <script type="module" src="/src/popup.js"></script>
+</body>
+</html>
